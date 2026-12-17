@@ -1,0 +1,8 @@
+/* phone / install support (hosted copy) */
+.pwa-install { display: flex; gap: 12px; align-items: flex-start; background: #EEF3FE; border: 1px solid #C9D9FB; color: #0B1F3A; border-radius: 10px; padding: 12px 14px; font-size: 13.5px; text-align: left; }
+.pwa-install > div { flex: 1; }
+.pwa-install p { margin: 3px 0 8px; color: #334155; }
+.pwa-install .pwa-how { display: block; }
+.pwa-install.big { margin: 4px 0 18px; }
+#banner .pwa-install + .banner, #banner .banner + .pwa-install { margin-top: 8px; }
+@media (display-mode: standalone) { #top { padding-top: calc(10px + env(safe-area-inset-top)); } }

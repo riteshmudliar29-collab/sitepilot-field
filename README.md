@@ -1,1 +1,3 @@
-# sitepilot-field
+# SITEPILOT field app
+
+App files only.
